@@ -1,0 +1,32 @@
+products = [
+    {
+        "id": 1,
+        "name": "Airpods Wireless Bluetooth Headphones",
+        "description": "Bluetooth technology lets you connect it with compatible devices wirelessly",
+        "price": 89.99,
+        "countInStock": 10,
+        "rating": 4.5,
+        "numReviews": 12,
+        "image": "/images/airpods.jpg",
+    },
+    {
+        "id": 2,
+        "name": "iPhone 11 Pro 256GB Memory",
+        "description": "Introducing the iPhone 11 Pro. A transformative triple-camera system.",
+        "price": 599.99,
+        "countInStock": 7,
+        "rating": 4.0,
+        "numReviews": 8,
+        "image": "/images/phone.jpg",
+    },
+    {
+        "id": 3,
+        "name": "Cannon EOS 80D DSLR Camera",
+        "description": "Characterized by versatile imaging specs, this camera is perfect for capturing moments.",
+        "price": 929.99,
+        "countInStock": 5,
+        "rating": 3,
+        "numReviews": 12,
+        "image": "/images/camera.jpg",
+    },
+]
