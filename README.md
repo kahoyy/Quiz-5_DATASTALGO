@@ -10,8 +10,19 @@ Quick instructions to run the Django API locally.
 1. Create and activate a virtual environment
 ```powershell
 python -m venv .venv
-.venv\Scripts\Activate.ps1
+.venv\Scripts\Activate.ps1  # PowerShell
 ```
+
+If PowerShell blocks script execution, run this once in an elevated or admin PowerShell:
+```powershell
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+```
+
+Or use Command Prompt (CMD):
+```powershell
+.venv\Scripts\activate.bat
+```
+On some Windows setups you may need `py -3` instead of `python`.
 2. Install dependencies
 ```powershell
 pip install -r requirements.txt
@@ -19,6 +30,10 @@ pip install -r requirements.txt
 If a `requirements.txt` is not present, install the main deps:
 ```powershell
 pip install django djangorestframework djangorestframework-simplejwt
+```
+To create a `requirements.txt` after installing packages locally run:
+```powershell
+pip freeze > requirements.txt
 ```
 3. Apply database migrations
 ```powershell
@@ -51,6 +66,10 @@ python test_signup.py
 python test_conversation.py
 python test_routes.py
 ```
+Or use Django's test runner (recommended):
+```powershell
+python backend/manage.py test
+```
 
 ## Notes & Troubleshooting
 - If you see a `DisallowedHost` error while running test scripts, add `testserver` to `ALLOWED_HOSTS` in `backend/backend/settings.py`.
@@ -63,4 +82,3 @@ python test_routes.py
 - backend/conversations/ — conversation models, serializers, views, urls
 - backend/authentication/ — auth serializers, views, urls
 
-If you want, I can generate a `requirements.txt` from the current environment and add it to the repo. Would you like that?
